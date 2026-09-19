@@ -11,7 +11,7 @@ I enjoy **building creative, secure, and impactful digital solutions** and const
 
 **Web Development:** HTML, CSS, JavaScript , React , TypeScript
 
-**Interests:** App Development, Cybersecurity, Game Development
+**Interests:** App Development, Cybersecurity
 
 **Design & 3D Tools:** Figma, Blender
 
