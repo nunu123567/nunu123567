@@ -1,7 +1,16 @@
-## Hello there 👋, I’m Sanuji
+## Hello there 👋, I'm Sanuji
 
-I’m an **IT student** passionate about **web development, cloud engineering, and cybersecurity**.  
-I enjoy **building creative, secure, and impactful digital solutions** and constantly learning new technologies.
+**IT student (B.Eng.) at VAMK, Finland**, focused on **cybersecurity** and **software development**.
+I enjoy building secure, practical tools and constantly learning new technologies.
+
+---
+
+## 🎓 Certifications & Training
+
+- ✅ Google Cybersecurity Certificate
+- ✅ AWS Security Engineer: Intro to AWS Cloud Security & Role Workflow
+- 🔄 CompTIA (in progress)
+- 🧪 Hands-on practice: [TryHackMe](https://tryhackme.com/p/sanu325) · [LetsDefend](https://app.letsdefend.io/user/Sanu156)
 
 ---
 
@@ -15,59 +24,38 @@ I enjoy **building creative, secure, and impactful digital solutions** and const
 
 **Cybersecurity:** Network scanning (Scapy), TCP/IP and socket programming, cryptography basics (Diffie-Hellman, AES, SHA-256), CVSS risk scoring, Linux, incident documentation
 
-**Certifications & Training:** Google Cybersecurity Certificate ✅ · AWS Security Engineer: Intro to AWS Cloud Security & Role Workflow ✅ · CompTIA (in progress) · TryHackMe & LetsDefend practice
-
 **Design & 3D Tools:** Figma, Blender
 
 **Languages:** English (working proficiency), Finnish (A2)
 
 ---
 
-## 📒 Projects
+## 🔐 Cybersecurity Projects
 
-Here are some projects I’ve built:
-- 🔍 **Python Port Scanner** – Multithreaded TCP SYN port scanner built with Python and Scapy. Features include port range scanning, open port detection, banner grabbing, service identification, and concurrent scanning using ThreadPoolExecutor.
-- 🚀 **Diffie-Hellman AES Encryption Demo** – Python project demonstrating secure key exchange with Diffie-Hellman, and message encryption/decryption using AES (Fernet).
-- 🌐 **Python Client-Server Application** – Multithreaded TCP client-server application built with Python sockets and threading, demonstrating network communication, message protocols, and concurrent client handling.
-- 🚲 **Bike Rental App** – A full-stack application to rent bikes, built with HTML, CSS and JavaScript (UI designed in Figma)  
-- 🥗 **Salad Configurator** – Interactive app to build and customize salad bowls using React and TypeScript  
-- 🎁 **Gift Listing Application** – Desktop app built with Java Swing to manage gift items efficiently  
+- 🛡️ **[SentinelSOC](https://github.com/nunu123567/SentinelSOC)**: log monitoring
+- 🔍 **[Python Port Scanner](https://github.com/nunu123567/portScanner)**: Multithreaded TCP SYN port scanner built with Python and Scapy. Port range scanning, open port detection, banner grabbing, service identification, and concurrent scanning with ThreadPoolExecutor. *For educational use on systems you own or have permission to test.*
+- 📊 **[CVSS Calculator](https://github.com/nunu123567/cvss-calculator)**: Python tool for calculating CVSS vulnerability severity scores.
+- 🚀 **[Diffie-Hellman AES Encryption Demo](https://github.com/nunu123567/dh-sha256-aes)**: Secure key exchange with Diffie-Hellman, SHA-256 key derivation, and AES message encryption/decryption.
+- 🌐 **[Python Client-Server Application](https://github.com/nunu123567/python-client-server)**: Multithreaded TCP chat application using Python sockets and threading.
+
+## 🧩 Development Projects
+
+- 🚲 **[Bike Rental App](https://github.com/nunu123567/bike-rental)**: Full-stack bike rental app in HTML, CSS and JavaScript (UI designed in Figma)
+- 🥗 **[Salad Configurator](https://github.com/Samurdhika/salad-configurator)**: Interactive salad builder using React and TypeScript (team project)
+- 🎁 **[Gift List Application](https://github.com/nunu123567/Gift-List-Application)**: Java Swing desktop app for managing gift items
+
+---
+
+## 🎯 Goals
+
+- Grow my **cybersecurity** skills: SOC analysis, threat detection and cloud security
+- Build more **full-stack applications** with interactive UI/UX
+- Improve **problem-solving and coding skills** every day
+- Contribute to **open-source projects** and collaborate with other developers
 
 ---
 
-## 👩‍💻 Goals
+## 📩 Contact
 
-- Build **more full-stack applications** with interactive UI/UX 
-- Expand **cyber security skills**
-- Improve **problem-solving and coding skills** every day  
-- Contribute to **open-source projects** and collaborate with other developers  
-
----
-## 🔐 Cybersecurity Practice
-- [TryHackMe](https://tryhackme.com/p/sanu325): hands-on labs and learning paths
-- [LetsDefend](https://app.letsdefend.io/user/Sanu156): SOC analyst practice
-
----
-  
-## 📩 How to reach me:
-
-- LinkedIn: www.linkedin.com/in/sanuji-wimansa-gamagedara
+- LinkedIn: [Sanuji Gamagedara](https://www.linkedin.com/in/sanuji-wimansa-gamagedara)
 - Email: wimansasanuji@gmail.com
-
----
-
-
-<!--
-**nunu123567/nunu123567** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
