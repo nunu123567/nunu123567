@@ -7,13 +7,19 @@ I enjoy **building creative, secure, and impactful digital solutions** and const
 
 ## 💻 Skills
 
-**Programming:** C, JavaScript, Java, SQL , Python 
+**Programming:** Python, Java, JavaScript, TypeScript, C, C#, SQL
 
-**Web Development:** HTML, CSS, JavaScript , React , TypeScript
+**Web & Backend:** HTML, CSS, React, Spring Boot, REST APIs
 
-**Interests:** App Development, Cybersecurity
+**Databases & DevOps:** PostgreSQL, Docker, Git/GitHub
+
+**Cybersecurity:** Network scanning (Scapy), TCP/IP and socket programming, cryptography basics (Diffie-Hellman, AES, SHA-256), CVSS risk scoring, Linux, incident documentation
+
+**Certifications & Training:** Google Cybersecurity Certificate ✅ · AWS Security Engineer: Intro to AWS Cloud Security & Role Workflow ✅ · CompTIA (in progress) · TryHackMe & LetsDefend practice
 
 **Design & 3D Tools:** Figma, Blender
+
+**Languages:** English (working proficiency), Finnish (A2)
 
 ---
 
