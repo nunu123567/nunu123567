@@ -37,7 +37,12 @@ Here are some projects I’ve built:
 - Contribute to **open-source projects** and collaborate with other developers  
 
 ---
+## 🔐 Cybersecurity Practice
+- [TryHackMe](https://tryhackme.com/p/sanu325): hands-on labs and learning paths
+- [LetsDefend](https://app.letsdefend.io/user/Sanu156): SOC analyst practice
 
+---
+  
 ## 📩 How to reach me:
 
 - LinkedIn: www.linkedin.com/in/sanuji-wimansa-gamagedara
